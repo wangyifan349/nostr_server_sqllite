@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+nostr_server_sql.db
+nostr_server_sql.db-shm
+nostr_server_sql.db-wal
+.venv/
+venv/
